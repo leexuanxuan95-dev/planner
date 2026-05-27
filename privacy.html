@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy Policy — Blockday</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#111; --muted:#666; --accent:#4C7DF0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0c0c10; --fg:#f3f3f5; --muted:#9aa0a6; } }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+  .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 34px; letter-spacing: -1px; margin: 0 0 4px; }
+  .updated { color: var(--muted); margin-bottom: 28px; }
+  h2 { font-size: 22px; margin-top: 32px; letter-spacing: -.3px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 22 May 2026</p>
+
+  <p>Blockday is a productivity app made by Atrium (the developer of record: Zhang Jiahao). This policy explains what data the app does and does not handle. The short version: Blockday is account-free and we operate no server. Your tasks live on your device and your iCloud only.</p>
+
+  <h2>What we collect</h2>
+  <p>Nothing. We do not run any server, we do not operate an analytics or crash-reporting pipeline, and we ship no third-party SDKs that contact a network at runtime. We do not use the IDFA. We do not fingerprint your device.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li>Your tasks, time blocks, subtasks, notes, recurrences, templates, and Pomodoro history — stored locally with file-protection level "Complete" and (if you opt in) mirrored to your iCloud private database via CloudKit. Apple end-to-end encrypts CloudKit private data.</li>
+    <li>Your preferences (theme, reduce-motion, workday hours, completion-haptic toggle) — stored in <code>NSUbiquitousKeyValueStore</code> so they sync across your Apple devices.</li>
+  </ul>
+
+  <h2>System permissions Blockday may request</h2>
+  <ul>
+    <li><strong>Notifications</strong> — to alert you when a Pomodoro finishes. Never used for marketing.</li>
+    <li><strong>Calendars (Full Access)</strong> — to read existing events for context on your timeline and (optionally) write Blockday blocks into a dedicated "Blockday" calendar.</li>
+    <li><strong>Reminders (Full Access)</strong> — to two-way sync unscheduled tasks with a "Blockday Inbox" reminder list.</li>
+    <li><strong>Focus Status</strong> — to filter the visible task list to the active Focus.</li>
+  </ul>
+  <p>All four are optional and deferred until the moment the feature is invoked. You can revoke any of them at any time in iOS Settings.</p>
+
+  <h2>Apple Intelligence</h2>
+  <p>On Apple-Intelligence-eligible devices running iOS 26 or later, Blockday uses Apple's <code>FoundationModels</code> framework to generate auto-schedule suggestions and weekly summaries. These calls run entirely on-device. Apple's framework does not send your inputs over the network. We never see them either.</p>
+
+  <h2>StoreKit</h2>
+  <p>Subscriptions are processed by Apple via StoreKit. We see only the transaction identifier and product ID that StoreKit gives us locally, which we use to unlock features. We do not receive any other purchase information.</p>
+
+  <h2>Children</h2>
+  <p>Blockday is rated 4+. It contains no targeted advertising, no third-party SDKs, and no account-based data collection.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy ever changes materially, we will update the date at the top and surface a notice inside the app.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a></p>
+</div>
+</body>
+</html>
